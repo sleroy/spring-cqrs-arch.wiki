@@ -39,7 +39,7 @@ For the query part, I recommend a progressive approach :
 
 
 ***
-www.byoskill.com
-www.sylvainleroy.com
+[www.byoskill.com](www.byoskill.com)
+[www.sylvainleroy.com](Blog sylvainleroy.com)
 
 
