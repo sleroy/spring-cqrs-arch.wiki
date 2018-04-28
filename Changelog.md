@@ -36,3 +36,7 @@
 
 - Bug fix with dependency scanning
 - Better exception management for constraint violations
+
+***
+[www.byoskill.com](www.byoskill.com)
+[www.sylvainleroy.com](Blog sylvainleroy.com)
