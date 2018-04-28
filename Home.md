@@ -36,3 +36,10 @@ For the query part, I recommend a progressive approach :
 - Use another database access technology (without ORM or NoSQL)
 
 ![Module architecture design](schema.png)
+
+
+***
+www.byoskill.com
+www.sylvainleroy.com
+
+
