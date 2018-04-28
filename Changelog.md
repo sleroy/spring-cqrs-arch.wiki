@@ -1,4 +1,5 @@
 # Changelog
+* 0.7.0 : New configuration system fully compatible with SpringBoot using the annotation @EnableCqrsModule
 
 * 0.6.2 : Second Refactoring adding a grace period of 30 seconds before brute-force closing.
 
