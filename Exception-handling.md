@@ -17,7 +17,7 @@ The behaviour can be changed using your own ICommandExceptionHandler.
 
 ## Listener on command execution
 
-It is possible to implement a listener (or many) to trap the execution of a command through the gate.
+It is possible to implement one or more listeners to trap the execution of a command through the gate.
 
 To do so, simply implement a new Spring bean implementing the interface ICommandExecutionListener.
 
