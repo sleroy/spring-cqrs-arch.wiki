@@ -1,3 +1,3 @@
-My company sitee : www.byoskill.com
+My company site : www.byoskill.com
 
 My blog www.sylvainleroy.com
