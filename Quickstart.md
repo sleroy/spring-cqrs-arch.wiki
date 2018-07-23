@@ -9,7 +9,8 @@ DefaultCqrsConfiguration.class,
 GuavaAsyncEventBusConfiguration.class,
 CqrsInjectionConfiguration.class,
 CommandServicePostProcessor.class })
-``̀`
+```
+
 This code is declaring the default configuration for CQRS :
 
 * `DefaultCqrsConfiguration` : here you can overload the settings as the log level, enabling the profiling etc
