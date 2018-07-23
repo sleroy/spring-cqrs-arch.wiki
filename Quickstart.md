@@ -4,11 +4,11 @@ To use the framework :
 * If you are using Spring boot, add the following code to your application :
 
 ```
-@ContextConfiguration(classes = { 
-DefaultCqrsConfiguration.class,
-GuavaAsyncEventBusConfiguration.class,
-CqrsInjectionConfiguration.class,
-CommandServicePostProcessor.class })
+@Import(value = {
+	DefaultCqrsConfiguration.class,
+	GuavaAsyncEventBusConfiguration.class,
+	CqrsInjectionConfiguration.class,
+	CommandServicePostProcessor.class })
 ```
 
 This code is declaring the default configuration for CQRS :
