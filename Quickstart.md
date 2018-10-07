@@ -24,7 +24,7 @@ If you are not declaring Guava in your own project :
 
 Otherwise exclude the bundled version to use your own :
 
-`
+```
 <dependency>
 	<groupId>com.byoskill.spring.cqrs</groupId>
 	<artifactId>spring-cqrs-module</artifactId>
@@ -36,7 +36,7 @@ Otherwise exclude the bundled version to use your own :
 		</exclusion>
 	</exclusions>
 </dependency>
-`
+```
 
 * If you are using Spring boot, add the following code to your application :
 
