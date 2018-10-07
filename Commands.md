@@ -49,9 +49,9 @@ The methods are returning the results of the command execution.
 
 ### Write a command handler
 
-To write a command handler, you need to implement a Spring bean defining the interface *ICommandHandler*.
+To write a command handler, you need to implement a Spring bean defining the interface *CommandServiceSpec*.
 
-The interface *ICommandHandler* is taking two type parameters :
+The interface *CommandServiceSpec* is taking two type parameters :
 * the first one is the command handled : exemple CreateNewCommand
 * the second is the returned type of the command handler: the result produced by the execution of the command.
 
@@ -59,8 +59,8 @@ example :
 
 
 ```
-@CommandHandler
-public class CreateNewUserCommandHandler implements ICommandHandler<CreateNewUserCommand, Integer> {
+@CommandService
+public class CreateNewUserCommandService implements ICommandService<CreateNewUserCommand, Integer> {
 @Override
 	public Integer handle(final CreateNwUserCommand command) throws Exception {
 
