@@ -74,7 +74,7 @@ We also recommend to send events to notify the change in the repository. The gat
 
 ```
 @CommandService
-public class CreateNewUserCommandHandler implements CommandServiceSpec<CreateNewUserCommand, Integer> {
+public class CreateNewUserCommandService implements CommandServiceSpec<CreateNewUserCommand, Integer> {
 
 @Autowired
 private Gate gate;
