@@ -47,15 +47,15 @@ You have two possibilities to send a command :
 
 The methods are returning the results of the command execution.
 
-### Write a command handler
+### Write a command service
 
-To write a command handler, you need to implement a Spring bean defining the interface *CommandServiceSpec*.
+To write a service that will handle your command, you need to implement a Spring bean defining the interface *CommandServiceSpec*.
 
 The interface *CommandServiceSpec* is taking two type parameters :
 * the first one is the command handled : exemple CreateNewCommand
 * the second is the returned type of the command handler: the result produced by the execution of the command.
 
-example : 
+Example : 
 
 
 ```
@@ -73,8 +73,8 @@ We also recommend to send events to notify the change in the repository. The gat
 
 
 ```
-@CommandHandler
-public class CreateNewUserCommandHandler implements ICommandHandler<CreateNewUserCommand, Integer> {
+@CommandService
+public class CreateNewUserCommandHandler implements CommandServiceSpec<CreateNewUserCommand, Integer> {
 
 @Autowired
 private Gate gate;
