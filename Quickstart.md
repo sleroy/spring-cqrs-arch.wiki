@@ -1,10 +1,12 @@
-## Quickstart
+# Quickstart
+
+## Bootstrap project
 
 *NEW* : I am maintaining a small bootstrap project using Spring Boot to illustrate a generic configuration.
 
 The project is there : https://github.com/sleroy/spring-cqrs-arch-bootstrap
 
-## Instructions
+## Step by step instructions
 
 To use the framework : 
 
