@@ -14,13 +14,14 @@ To use the framework :
 
 If you are not declaring Guava in your own project : 
 
-`
+```
 <dependency>
 	<groupId>com.byoskill.spring.cqrs</groupId>
 	<artifactId>spring-cqrs-module</artifactId>
 	<version>${lib.cqrs.version}</version>
 </dependency>
-̀
+```
+
 Otherwise exclude the bundled version to use your own :
 
 `
