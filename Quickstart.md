@@ -38,6 +38,8 @@ Otherwise exclude the bundled version to use your own :
 </dependency>
 ```
 
+### Configuration using Spring BOOT
+
 * If you are using Spring boot, add the following code to your application :
 
 ```
@@ -54,6 +56,10 @@ This code is declaring the default configuration for CQRS :
 * `GuavaAsyncEventBusConfiguration` : the module requires an EventBus. The default implementation is using Guava Event Bus.
 * `CqrsInjectionConfiguration` : we are not using component scanning. The module is loaded with this Configuration bean.
 * `CommandServicePostProcessor` : this bean post process will add automatically all beans defining the `CommandServiceSpec` interface;
+
+### Configuration for non-spring Java applications
+
+TBD
 
 ***
 [www.byoskill.com](www.byoskill.com)
