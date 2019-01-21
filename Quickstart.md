@@ -43,12 +43,18 @@ Otherwise exclude the bundled version to use your own :
 * If you are using Spring boot, add the following code to your application :
 
 ```
-@Import(value = {
-	DefaultCqrsConfiguration.class,
-	GuavaAsyncEventBusConfiguration.class,
-	CqrsInjectionConfiguration.class,
-	CommandServicePostProcessor.class })
+@EnableCqrsModule
 ```
+
+It will provide a default configuration. 
+
+Each configuration class can be overloaded to change the CQRS module behaviour : 
+
+```
+   Class<?>[] customConfiguration() default { ImportDefaultCqrsConfiguration.class, ImportGuavaAsyncEventBusConfiguration.class,
+	    ImportCommandServiceScanningConfiguration.class };
+```
+
 
 This code is declaring the default configuration for CQRS :
 
