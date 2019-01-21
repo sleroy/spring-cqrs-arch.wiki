@@ -58,10 +58,14 @@ Each configuration class can be overloaded to change the CQRS module behaviour :
 
 This code is declaring the default configuration for CQRS :
 
-* `DefaultCqrsConfiguration` : here you can overload the settings as the log level, enabling the profiling etc
-* `GuavaAsyncEventBusConfiguration` : the module requires an EventBus. The default implementation is using Guava Event Bus.
-* `CqrsInjectionConfiguration` : we are not using component scanning. The module is loaded with this Configuration bean.
-* `CommandServicePostProcessor` : this bean post process will add automatically all beans defining the `CommandServiceSpec` interface;
+* `ImportDefaultCqrsConfiguration` this configuration class defines differents aspects of the CQRS module : 
+
+  * The logging step : how each executed command will be logged
+  * The tracing step : whether each command should be traced and stored on disk to produce integration tests
+  * The throttling interface : if you need to throttle some commands like API Calls
+  * The Fork join pool : use the default or a specific thread pool since the commands are executed asynchronously
+  * `UncaughtExceptionHandler`: the exception handler to perform specific behaviour when a command is failing or throwing an exception.
+
 
 ### Configuration for non-spring Java applications
 
