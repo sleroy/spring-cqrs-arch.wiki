@@ -48,6 +48,8 @@ Otherwise exclude the bundled version to use your own :
 
 It will provide a default configuration. 
 
+## Configuration
+
 Each configuration class can be overloaded to change the CQRS module behaviour : 
 
 ```
@@ -55,6 +57,8 @@ Each configuration class can be overloaded to change the CQRS module behaviour :
 	    ImportCommandServiceScanningConfiguration.class };
 ```
 
+
+### ImportDefaultCqrsConfiguration
 
 This code is declaring the default configuration for CQRS :
 
@@ -66,10 +70,15 @@ This code is declaring the default configuration for CQRS :
   * The Fork join pool : use the default or a specific thread pool since the commands are executed asynchronously
   * `UncaughtExceptionHandler`: the exception handler to perform specific behaviour when a command is failing or throwing an exception.
 
+### ImportGuavaAsyncEventBusConfiguration
 
-### Configuration for non-spring Java applications
+Our CQRS Module allows the command services to throw events. By default, we are using a simple Guava EventBus to receive the events, propagate them and help the developer to define event handlers.
 
-TBD
+However production environments would most likely rely on AMQP, MQ Buses to propagate the events to other services. If this functionality is interesting you, I recommend you to overload this configuration.
+
+### ImportCommandServiceScanningConfiguration
+
+This configuration class allow you to define a command post processor after the service execution.
 
 ***
 [www.byoskill.com](www.byoskill.com)
