@@ -1,5 +1,6 @@
 # Changelog
 
+* Release *1.1.3*: Adding support for Java Lambdas as CommandServiceSpec.
 * Release *1.0.6*: Added a new feature allowing to filter (and preprocess) commands before sending them to the CommandExecutor.
 * Release *1.0.5*: Fix bug in insertBefore() in the Workflow Customizer bean.
 * Release *1.0.4*: Upgrade to Guava 26.0
